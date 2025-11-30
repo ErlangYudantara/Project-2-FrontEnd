@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    color: white
+}
+
+body{
+    background-image: url(gambar/background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 14vh;
+    padding: 15px 30px;
+    background-color:#3b2f2f;
+    position: sticky;
+    padding: 15px 30px;
+    top: 0;
+    z-index: 9999;
+}
+
+nav img{
+    border-radius: 25px;
+}
+.gambar-logo{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10px 10px;
+    background-color: #6F4E37;
+
+    border-radius: 10px;
+}
+.gambar-logo h5{
+    margin-left: 10px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+}
+
+/*TEXT YANG ADA DI HOME*/
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    text-align: center;
+    height: 100vh;
+}
+
+.container-home{
+    background-color: burlywood;
+    padding: 20px 20px;
+    border-radius: 25px;
+    line-height: 1.6;
+}
+
+/*BUTTON CONTACT*/
+.contact{
+    background-color: chocolate;
+    padding: 20px 20px;
+    max-width: fit-content;
+    margin: 0 auto;
+    border-radius: 15px;
+    transition: all 0.3s ease; /* tambahkan di sini */
+}
+.contact:hover{
+    transform: scale(0.85);
+}
+.btn-contact{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/*Halaman Form Contact*/
+.video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    flex-direction: column;
+}
+.video h4{
+  text-align: center;
+ margin-bottom: 50px;
+}
+.box-video{
+  background-color: #3b2f2f;
+  border-radius: 25px;
+  padding: 20px 20px;
+  max-width: fit-content;
+  margin-right: 50px;
+}
+.video h4{
+  margin-top: 20px;
+}
+/*Form Contactnya*/
+.form{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:  #6F4E37;
+    gap:10px;
+}
+.form h3{
+    text-align: center;
+    margin-bottom: 2vh;
+}
+.form input{
+    border-radius: 15px;
+    padding: 10px 10px;
+}
+.form input,.form textarea{
+    max-width: 400px;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+.form button{
+    width: 100%;
+    padding: 10px 10px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    border-radius: 25px;
+}
+::placeholder{
+    color: white;
+}
+
+
+/*Box halaman form contact*/
+.box-contact{
+    background-color: burlywood;
+    padding: 50px 50px;
+    border-radius: 25px;
+}
+
+/*FOOTER*/
+.coffee-footer {
+  background-color: #3b2f2f;
+  color: #fff;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container div {
+  flex: 1 1 250px;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  margin-bottom: 12px;
+  color: #e3b587;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  color: #e3b587;
+}
+
+.icons a {
+  display: inline-block;
+  margin-right: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.icons a:hover {
+  color: #e3b587;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #7a6666;
+  padding-top: 15px;
+  font-size: 0.9rem;
+}
+
+/* ===========================
+      RESPONSIVE BREAKPOINT
+   =========================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .footer-container {
+    gap: 20px;
+  }
+  .footer-container div {
+    flex: 1 1 45%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .icons a {
+    margin: 0 8px;
+  }
+}
