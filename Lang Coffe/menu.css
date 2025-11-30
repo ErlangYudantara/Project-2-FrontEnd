@@ -1,0 +1,211 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    color: white
+}
+
+body{
+    background-color: #6F4E37;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 14vh;
+    padding: 15px 30px;
+    background-color:#3b2f2f;
+    position: sticky;
+    padding: 15px 30px;
+    top: 0;
+    z-index: 9999;
+
+}
+
+nav img{
+    border-radius: 25px;
+}
+.gambar-logo{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10px 10px;
+    background-color: #6F4E37;
+    border-radius: 10px;
+}
+.gambar-logo h5{
+    margin-left: 10px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+nav ul li a:hover{
+    text-decoration: underline;
+}
+
+/*MENU*/
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+    background-color: burlywood;
+    max-width: fit-content;
+    margin: 0 auto;
+    margin-top: 50px;
+    border-radius: 15px;
+}
+
+.section-title{
+    font-size: 28px;
+    padding: 40px;
+    border-left: 6px solid burlywood;
+    width: fit-content;
+}
+.card img{
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    width: 100%;
+}
+.menu-card{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 20px;
+    padding: 10px 20px;
+}
+.card{
+    background: burlywood;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0,3s;
+}
+.card:hover{
+    transform: translateY(-8px);
+}
+.card h3 {
+    margin: 12px 0 5px;
+    font-size: 20px;
+}
+.price {
+    color: #6F4E37;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* RESPONSIVE SMALL SCREEN */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .card img {
+        height: 150px;
+    }
+}
+
+/*FOOTER*/
+.coffee-footer {
+  background-color: #3b2f2f;
+  color: #fff;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-container div {
+  flex: 1 1 250px;
+}
+
+.footer-container h3,
+.footer-container h4 {
+  margin-bottom: 12px;
+  color: #e3b587;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  color: #e3b587;
+}
+
+.icons a {
+  display: inline-block;
+  margin-right: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.icons a:hover {
+  color: #e3b587;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #7a6666;
+  padding-top: 15px;
+  font-size: 0.9rem;
+}
+
+/* ===========================
+      RESPONSIVE BREAKPOINT
+   =========================== */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .footer-container {
+    gap: 20px;
+  }
+  .footer-container div {
+    flex: 1 1 45%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .icons a {
+    margin: 0 8px;
+  }
+}
